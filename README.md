@@ -15,3 +15,10 @@ I am preparing for Google Summer of Code 2027.
 
 ## My Goal
 To become a successful Open Source Contributor and contribute to real-world projects.
+
+## What I Learned Today
+
+- Git Branching
+- Creating a new branch
+- Switching between branches
+- Understanding Git workflow
